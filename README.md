@@ -1,4 +1,4 @@
-<img src="./assets/ohm.gif" width="100%" alt="Dhruv Aggarwal · Ohm connects six projects across software, electronics and commerce in Ambala, India.">
+<img src= "assets/ohm.gif" width="100%" alt="Dhruv Aggarwal · Ohm connects six projects across software, electronics and commerce in Ambala, India.">
 
 **Meet Ohm. He’s wearing my frames and taking credit for my wiring.**
 
