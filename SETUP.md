@@ -1,0 +1,1 @@
+Upload README.md and the entire assets folder to the root of dhruvaggarwal2810/dhruvaggarwal2810 on main. Keep existing unrelated files. The banner is an animated GIF. The cards and toolbox are PNG fallbacks. Original SVG animations are available in the earlier Dhruv-Ohm package.
