@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="134" viewBox="0 0 1200 134" font-family="Helvetica,Arial,sans-serif"><rect width="1200" height="134" rx="21" fill="#081a20"/>
+<g transform="translate(150 110) scale(.85)"><g stroke-linejoin="round">
+<animateTransform attributeName="transform" type="translate" values="0 4;0 -7;0 4" keySplines=".45 0 .55 1;.45 0 .55 1" calcMode="spline" dur="3.6s" repeatCount="indefinite"/>
+<path d="M0 -56v-45" stroke="#e5dcc2" stroke-width="8"/>
+<circle cy="-103" r="10" fill="#fc8e55"/><circle cy="-103" r="11" stroke="#fc8e55" stroke-width="3" fill="none"><animate attributeName="r" values="10;26" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.2s" repeatCount="indefinite"/></circle>
+<rect x="-115" y="-25" width="230" height="59" rx="17" fill="#cc6236" stroke="#0a1419" stroke-width="7"/>
+<rect x="-98" y="-71" width="196" height="148" rx="46" fill="#928f80" stroke="#06171b" stroke-width="7"/>
+<rect x="-96" y="-71" width="192" height="135" rx="44" fill="#eee2be"/>
+<path d="M-76 -47q6 -13 27 -14h40" fill="none" stroke="#fffae7" stroke-width="6" stroke-linecap="round"/>
+<rect x="-85" y="-46" width="170" height="99" rx="34" fill="#0a2228" stroke="#b4a482" stroke-width="5"/>
+<path d="M-85 0h170" stroke="#ffb44a" stroke-width="7"/>
+<path d="M-11 29q11 13 22 0" fill="none" stroke="#8df2cb" stroke-width="4" stroke-linecap="round"/><g transform="translate(-41 0)"><circle r="36" fill="#102e38" stroke="#ffbe57" stroke-width="6"/>
+ <path d="M-24 -12q3 -8 12 -12" fill="none" stroke="#46747a" stroke-width="4" stroke-linecap="round"/>
+ <g><animateTransform attributeName="transform" type="translate" values="0 0;-9 0;-9 0;8 -2;8 -2;0 0;0 0" keyTimes="0;.08;.32;.4;.65;.72;1" dur="6s" repeatCount="indefinite"/>
+ <g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 .08;1 1;1 1" keyTimes="0;.55;.57;.59;1" dur="4.3s" repeatCount="indefinite"/><rect x="-8" y="-15" width="16" height="30" rx="8" fill="#86ffce"/><circle cx="2" cy="-8" r="3" fill="#effff5"/></g></g></g><g transform="translate(41 0)"><circle r="36" fill="#102e38" stroke="#ffbe57" stroke-width="6"/>
+ <path d="M-24 -12q3 -8 12 -12" fill="none" stroke="#46747a" stroke-width="4" stroke-linecap="round"/>
+ <g><animateTransform attributeName="transform" type="translate" values="0 0;-9 0;-9 0;8 -2;8 -2;0 0;0 0" keyTimes="0;.08;.32;.4;.65;.72;1" dur="6s" repeatCount="indefinite"/>
+ <g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 .08;1 1;1 1" keyTimes="0;.55;.57;.59;1" dur="4.3s" repeatCount="indefinite"/><rect x="-8" y="-15" width="16" height="30" rx="8" fill="#86ffce"/><circle cx="2" cy="-8" r="3" fill="#effff5"/></g></g></g></g></g><text x="295" y="81" font-family="monospace" font-size="34" fill="#ffce83">Ω</text><text x="348" y="81" font-size="35" font-weight="bold" fill="#fff1d3">Keep the tablet. I have an idea.</text>
+<g stroke="#73e6cb" fill="none" stroke-width="5"><path d="M934 67h49l12 -17 16 37 18 -63 21 86 15 -43h82" opacity=".4"/><path d="M934 67h49l12 -17 16 37 18 -63 21 86 15 -43h82" stroke-dasharray="50 390"><animate attributeName="stroke-dashoffset" from="50" to="-390" dur="3s" repeatCount="indefinite"/></path></g></svg>

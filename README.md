@@ -1,28 +1,44 @@
-<img src="./assets/dhruv-os.svg" width="100%" alt="Dhruv Aggarwal · DHRUV.OS · Electronics, software and founder of Elivate">
+<img src="./assets/ohm.svg" width="100%" alt="Dhruv Aggarwal · Ohm connects six projects across software, electronics and commerce in Ambala, India.">
 
-I’m **Dhruv**, an Electronics and Communication Engineering student in Ambala. I build software that gives older hardware a second life, and I run [Elivate](https://elivate.in/), an eyewear brand.
+**Meet Ohm. He’s wearing my frames and taking credit for my wiring.**
 
-## PhoneBox · A second life for an Android tablet
+I’m Dhruv. I study Electronics and Communication Engineering in Ambala and run [Elivate](https://elivate.in/). My favorite question is *“Can I make this do something else?”* It’s how an old Android tablet ended up controlling my PC and a row of ten LEDs learned to dance to sound.
 
-I turned an HP 7 Plus running Android 4.2.2 into a desk display for my Windows PC. I can glance over to check system activity, tap to launch an app, or follow a song word by word.
+[Portfolio ↗](https://dhruv.elivate.in/) · [LinkedIn ↗](https://www.linkedin.com/in/dhruv-aggarwal-7649b727b) · [Email me ↗](mailto:aggarwaldhruv2810@gmail.com)
 
-<a href="https://github.com/dhruvaggarwal2810/PhoneBox">
-  <img src="https://raw.githubusercontent.com/dhruvaggarwal2810/PhoneBox/main/docs/previews/01-home.jpg" width="49%" alt="PhoneBox home dashboard on the tablet">
-  <img src="https://raw.githubusercontent.com/dhruvaggarwal2810/PhoneBox/main/docs/previews/03-music-lyrics.jpg" width="49%" alt="PhoneBox music player with synchronized lyrics">
-</a>
+## Follow the wires
 
-**79% less RAM on the PC.** The first version rendered the display in Chromium on Windows and sent images to the tablet. I moved rendering into a native Android app. In my [PhoneBox benchmark](https://github.com/dhruvaggarwal2810/PhoneBox#readme), PC memory use dropped from 434.67 MB to 90.18 MB.
+<p>
+<a href="https://github.com/dhruvaggarwal2810/PhoneBox"><img src="./assets/phonebox.svg" width="49%" alt="PhoneBox · A native Android desk display that reduced PC RAM use by 79%"></a>
+<a href="https://elivate.in/"><img src="./assets/elivate.svg" width="49%" alt="Elivate · My eyewear brand and online store"></a>
+</p>
 
-| On the tablet | On the PC |
-| --- | --- |
-| **Java · Android** draws 14 clock faces, animates lyrics and keeps 49 wallpapers available offline. | **Python · .NET** sends system readings and playback data to the tablet and handles controls from the touchscreen. |
+<p>
+<a href="https://dhruv.elivate.in/projects/soundbridge/"><img src="./assets/soundbridge.svg" width="49%" alt="SoundBridge · An educational prototype that turns sound levels into light"></a>
+<a href="https://dhruv.elivate.in/projects/pulselab/"><img src="./assets/pulselab.svg" width="49%" alt="PulseLab · An Arduino ECG prototype with an OLED display"></a>
+</p>
 
-[Explore the PhoneBox source →](https://github.com/dhruvaggarwal2810/PhoneBox)
+<p>
+<a href="https://sansbg.in/"><img src="./assets/sansbg.svg" width="49%" alt="SansBG · A browser-based background remover with edge touch-ups"></a>
+<a href="https://dhruv.elivate.in/projects/#project-crawl-ai"><img src="./assets/crawl-ai.svg" width="49%" alt="Crawl AI · Canopy audits online stores and prioritizes SEO fixes"></a>
+</p>
 
-## Elivate · Building an eyewear brand
+## Inside the toolbox
 
-With PhoneBox, I design for a quick glance. At **Elivate**, I want people to take a closer look. I shape the brand and build the storefront around the details that help someone choose a pair of frames, from the curve of the bridge to how the temples look in profile.
+<img src="./assets/toolkit.svg" width="100%" alt="Python, Java, Android, Arduino, .NET, NumPy and pandas">
 
-[Browse the frames at Elivate →](https://elivate.in/)
+**My favorite PhoneBox fix** was deciding where the pixels should come from. Windows used to render every frame and send it to the tablet. Now the tablet draws its own clocks, lyrics and animations. [PC memory use fell from 435 MB to 90 MB.](https://github.com/dhruvaggarwal2810/PhoneBox#readme)
 
-<img src="./assets/signal.svg" width="100%" alt="">
+## A few things worth framing
+
+- **On stage** · Third Eye for the Blind, a wearable assistive tech project, earned third place at IEEE Day 2025 at my college.
+- **On a deadline** · I joined HackShift at IIIT Delhi with Team Firewall Force and took part in the multimodal AI hackathon at IIT Mandi.
+- **Back in class** · I earned an Elite certificate in Python for Data Science through IIT Madras and NPTEL, then completed their Python algorithms course.
+
+[See my credentials ↗](https://dhruv.elivate.in/certifications/) · [Explore the full project gallery ↗](https://dhruv.elivate.in/projects/)
+
+## What’s in your junk drawer?
+
+An old phone? A speaker with one good channel? [Tell me what you’ve been saving](mailto:aggarwaldhruv2810@gmail.com). I’d love to trade ideas for its second life.
+
+<img src="./assets/goodbye.svg" width="100%" alt="">

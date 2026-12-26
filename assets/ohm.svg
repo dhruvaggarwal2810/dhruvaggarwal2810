@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="652" viewBox="0 0 1200 652" font-family="Helvetica,Arial,sans-serif"><title>Dhruv Aggarwal and Ohm’s circuit map</title>
+<defs>
+<radialGradient id="bg"><stop stop-color="#174441"/><stop offset="1" stop-color="#081a20"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#8fc1ae" opacity=".21"/></pattern>
+</defs>
+<rect width="1200" height="652" rx="27" fill="url(#bg)"/><rect width="1200" height="652" rx="27" fill="url(#dots)"/>
+<g font-family="monospace" font-size="20" letter-spacing="2" fill="#a2c6ba"><text x="46" y="55">DHRUV.OS / 03</text><text x="1152" y="55" text-anchor="end">AMBALA · INDIA</text></g>
+<text x="600" y="134" fill="#fff1d3" font-weight="bold" font-size="92" letter-spacing="-4" text-anchor="middle">Dhruv Aggarwal</text>
+<text x="600" y="184" text-anchor="middle" fill="#a4d9c7" font-size="28">Electronics student   ·   Software builder   ·   Founder of Elivate</text>
+<g transform="translate(600 407)" fill="none" stroke="#70cfad">
+<circle r="155" opacity=".22"/><circle r="169" stroke-dasharray="2 11.27" stroke-width="6" opacity=".4"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="80s" repeatCount="indefinite"/></circle>
+</g><g transform="translate(0 0)">
+ <path d="M534 351L448 265H310" stroke="#ffb45b" fill="none" stroke-width="7" opacity=".76"/>
+ <path d="M534 351L448 265H310" stroke="#fffbe2" stroke-linecap="round" fill="none" stroke-width="8" stroke-dasharray="18 320"><animate attributeName="stroke-dashoffset" values="20;-318" begin="-0.0s" dur="3.4s" repeatCount="indefinite"/></path>
+ <circle cx="310" cy="265" r="13" stroke="#ffb45b" stroke-width="6" fill="#0a1e24"/><circle cx="310" cy="265" r="5" fill="#ffb45b"><animate attributeName="opacity" values="1;.15;1" dur="2s" repeatCount="indefinite"/></circle></g>
+ <text x="58" y="262" font-size="36" font-weight="bold" text-anchor="start" fill="#fff4db">PhoneBox</text>
+ <text x="58" y="295" font-size="20" font-family="monospace" text-anchor="start" fill="#ffb45b">01 / DESK DISPLAY</text><g transform="translate(1200 0) scale(-1 1)">
+ <path d="M534 351L448 265H310" stroke="#ffb45b" fill="none" stroke-width="7" opacity=".76"/>
+ <path d="M534 351L448 265H310" stroke="#fffbe2" stroke-linecap="round" fill="none" stroke-width="8" stroke-dasharray="18 320"><animate attributeName="stroke-dashoffset" values="20;-318" begin="-0.72s" dur="3.4s" repeatCount="indefinite"/></path>
+ <circle cx="310" cy="265" r="13" stroke="#ffb45b" stroke-width="6" fill="#0a1e24"/><circle cx="310" cy="265" r="5" fill="#ffb45b"><animate attributeName="opacity" values="1;.15;1" dur="2s" repeatCount="indefinite"/></circle></g>
+ <text x="1142" y="262" font-size="36" font-weight="bold" text-anchor="end" fill="#fff4db">Elivate</text>
+ <text x="1142" y="295" font-size="20" font-family="monospace" text-anchor="end" fill="#ffb45b">02 / EYEWEAR</text><g transform="translate(0 0)">
+ <path d="M500 407H310" stroke="#74e6cc" fill="none" stroke-width="7" opacity=".76"/>
+ <path d="M500 407H310" stroke="#fffbe2" stroke-linecap="round" fill="none" stroke-width="8" stroke-dasharray="18 320"><animate attributeName="stroke-dashoffset" values="20;-318" begin="-1.44s" dur="3.4s" repeatCount="indefinite"/></path>
+ <circle cx="310" cy="407" r="13" stroke="#74e6cc" stroke-width="6" fill="#0a1e24"/><circle cx="310" cy="407" r="5" fill="#74e6cc"><animate attributeName="opacity" values="1;.15;1" dur="2s" repeatCount="indefinite"/></circle></g>
+ <text x="58" y="404" font-size="36" font-weight="bold" text-anchor="start" fill="#fff4db">SoundBridge</text>
+ <text x="58" y="437" font-size="20" font-family="monospace" text-anchor="start" fill="#74e6cc">03 / SOUND TO LIGHT</text><g transform="translate(1200 0) scale(-1 1)">
+ <path d="M500 407H310" stroke="#74e6cc" fill="none" stroke-width="7" opacity=".76"/>
+ <path d="M500 407H310" stroke="#fffbe2" stroke-linecap="round" fill="none" stroke-width="8" stroke-dasharray="18 320"><animate attributeName="stroke-dashoffset" values="20;-318" begin="-2.16s" dur="3.4s" repeatCount="indefinite"/></path>
+ <circle cx="310" cy="407" r="13" stroke="#74e6cc" stroke-width="6" fill="#0a1e24"/><circle cx="310" cy="407" r="5" fill="#74e6cc"><animate attributeName="opacity" values="1;.15;1" dur="2s" repeatCount="indefinite"/></circle></g>
+ <text x="1142" y="404" font-size="36" font-weight="bold" text-anchor="end" fill="#fff4db">PulseLab</text>
+ <text x="1142" y="437" font-size="20" font-family="monospace" text-anchor="end" fill="#74e6cc">04 / ECG DISPLAY</text><g transform="translate(0 0)">
+ <path d="M534 463L448 549H310" stroke="#afa5ff" fill="none" stroke-width="7" opacity=".76"/>
+ <path d="M534 463L448 549H310" stroke="#fffbe2" stroke-linecap="round" fill="none" stroke-width="8" stroke-dasharray="18 320"><animate attributeName="stroke-dashoffset" values="20;-318" begin="-2.88s" dur="3.4s" repeatCount="indefinite"/></path>
+ <circle cx="310" cy="549" r="13" stroke="#afa5ff" stroke-width="6" fill="#0a1e24"/><circle cx="310" cy="549" r="5" fill="#afa5ff"><animate attributeName="opacity" values="1;.15;1" dur="2s" repeatCount="indefinite"/></circle></g>
+ <text x="58" y="546" font-size="36" font-weight="bold" text-anchor="start" fill="#fff4db">SansBG</text>
+ <text x="58" y="579" font-size="20" font-family="monospace" text-anchor="start" fill="#afa5ff">05 / IMAGE EDITOR</text><g transform="translate(1200 0) scale(-1 1)">
+ <path d="M534 463L448 549H310" stroke="#afa5ff" fill="none" stroke-width="7" opacity=".76"/>
+ <path d="M534 463L448 549H310" stroke="#fffbe2" stroke-linecap="round" fill="none" stroke-width="8" stroke-dasharray="18 320"><animate attributeName="stroke-dashoffset" values="20;-318" begin="-3.5999999999999996s" dur="3.4s" repeatCount="indefinite"/></path>
+ <circle cx="310" cy="549" r="13" stroke="#afa5ff" stroke-width="6" fill="#0a1e24"/><circle cx="310" cy="549" r="5" fill="#afa5ff"><animate attributeName="opacity" values="1;.15;1" dur="2s" repeatCount="indefinite"/></circle></g>
+ <text x="1142" y="546" font-size="36" font-weight="bold" text-anchor="end" fill="#fff4db">Crawl AI</text>
+ <text x="1142" y="579" font-size="20" font-family="monospace" text-anchor="end" fill="#afa5ff">06 / STORE AUDITS</text><g transform="translate(600 402)"><g stroke-linejoin="round">
+<animateTransform attributeName="transform" type="translate" values="0 4;0 -7;0 4" keySplines=".45 0 .55 1;.45 0 .55 1" calcMode="spline" dur="3.6s" repeatCount="indefinite"/>
+<path d="M0 -56v-45" stroke="#e5dcc2" stroke-width="8"/>
+<circle cy="-103" r="10" fill="#fc8e55"/><circle cy="-103" r="11" stroke="#fc8e55" stroke-width="3" fill="none"><animate attributeName="r" values="10;26" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.2s" repeatCount="indefinite"/></circle>
+<rect x="-115" y="-25" width="230" height="59" rx="17" fill="#cc6236" stroke="#0a1419" stroke-width="7"/>
+<rect x="-98" y="-71" width="196" height="148" rx="46" fill="#928f80" stroke="#06171b" stroke-width="7"/>
+<rect x="-96" y="-71" width="192" height="135" rx="44" fill="#eee2be"/>
+<path d="M-76 -47q6 -13 27 -14h40" fill="none" stroke="#fffae7" stroke-width="6" stroke-linecap="round"/>
+<rect x="-85" y="-46" width="170" height="99" rx="34" fill="#0a2228" stroke="#b4a482" stroke-width="5"/>
+<path d="M-85 0h170" stroke="#ffb44a" stroke-width="7"/>
+<path d="M-11 29q11 13 22 0" fill="none" stroke="#8df2cb" stroke-width="4" stroke-linecap="round"/><g transform="translate(-41 0)"><circle r="36" fill="#102e38" stroke="#ffbe57" stroke-width="6"/>
+ <path d="M-24 -12q3 -8 12 -12" fill="none" stroke="#46747a" stroke-width="4" stroke-linecap="round"/>
+ <g><animateTransform attributeName="transform" type="translate" values="0 0;-9 0;-9 0;8 -2;8 -2;0 0;0 0" keyTimes="0;.08;.32;.4;.65;.72;1" dur="6s" repeatCount="indefinite"/>
+ <g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 .08;1 1;1 1" keyTimes="0;.55;.57;.59;1" dur="4.3s" repeatCount="indefinite"/><rect x="-8" y="-15" width="16" height="30" rx="8" fill="#86ffce"/><circle cx="2" cy="-8" r="3" fill="#effff5"/></g></g></g><g transform="translate(41 0)"><circle r="36" fill="#102e38" stroke="#ffbe57" stroke-width="6"/>
+ <path d="M-24 -12q3 -8 12 -12" fill="none" stroke="#46747a" stroke-width="4" stroke-linecap="round"/>
+ <g><animateTransform attributeName="transform" type="translate" values="0 0;-9 0;-9 0;8 -2;8 -2;0 0;0 0" keyTimes="0;.08;.32;.4;.65;.72;1" dur="6s" repeatCount="indefinite"/>
+ <g><animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 .08;1 1;1 1" keyTimes="0;.55;.57;.59;1" dur="4.3s" repeatCount="indefinite"/><rect x="-8" y="-15" width="16" height="30" rx="8" fill="#86ffce"/><circle cx="2" cy="-8" r="3" fill="#effff5"/></g></g></g></g></g>
+<text x="600" y="518" text-anchor="middle" font-family="monospace" font-size="22" fill="#ffcd72">Ω OHM</text>
+<path d="M50 614H1150" stroke="#39605d" stroke-width="2"/><path d="M40 614h16m-8 -8v16" stroke="#8db4a7" stroke-width="3"/><path d="M40 98h16m-8 -8v16" stroke="#8db4a7" stroke-width="3"/><path d="M1144 614h16m-8 -8v16" stroke="#8db4a7" stroke-width="3"/><path d="M1144 98h16m-8 -8v16" stroke="#8db4a7" stroke-width="3"/></svg>
