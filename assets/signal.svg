@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58">
+<title>Elivate frames</title>
+<g fill="none" stroke="#c29a56" stroke-width="2.5">
+<path opacity=".55" d="M0 29H557M643 29H1200"/>
+<path d="M557 29a19 19 0 1 1 38 0a19 19 0 1 1 -38 0M595 29q5 -6 10 0M605 29a19 19 0 1 1 38 0a19 19 0 1 1 -38 0"/>
+<path stroke-width="4" stroke-dasharray="85 472" d="M0 29H557M1200 29H643"><animate attributeName="stroke-dashoffset" values="85;-472;-472" dur="4s" repeatCount="indefinite"/></path>
+</g></svg>
